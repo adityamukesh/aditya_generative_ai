@@ -1,0 +1,51 @@
+Answer mode: extractive (answer = retrieved PDF text, no LLM)
+
+Loaded existing ChromaDB from 'chroma_db' (99 chunks). No new embeddings made.
+==========================================================================================
+Q1. According to the Saptanga theory section of the provided text, what are the seven
+constituent limbs (Prakritis) of a sovereign state?
+  closest chunk: page-8-chunk-0 (similarity 0.672)
+  ANSWER: BOOK VI, CHAPTER 1: THE SAPTANGA THEORY OF THE SEVEN LIMBS OF STATE According to
+          the Saptanga theory expounded in this compendium, a sovereign state is
+          constituted by seven interdependent organic limbs (Prakritis): 1. Swamin (The
+          Sovereign Ruler or King) 2. Amatya (The Council of Ministers and High Officials)
+          3. Janapada (The Territory and its Settled Population) 4. Durga (The Fortified
+          Capital and Defensive Strongholds) 5. Kosha (The Royal Treasury and Financial
+          Reserves) 6. Danda or Bala (The Standing Army and Coercive Authority) 7. Mitra
+          (The Steadfast Foreign Ally)
+  SOURCES: ['page-8-chunk-0']
+==========================================================================================
+Q2. In which year was the Battle of Plassey fought between the British East India Company
+and the Nawab of Bengal?
+  closest chunk: page-41-chunk-1 (similarity 0.193)
+  ANSWER: [not found]
+  SOURCES: []
+==========================================================================================
+Q3. How many categories of envoys (Dutas) are identified in the text according to their
+level of authority, and what are their designations?
+  closest chunk: page-19-chunk-0 (similarity 0.693)
+  ANSWER: BOOK I, CHAPTER 16: CLASSIFICATION AND AUTHORITY OF ENVOYS (DUTAS) In diplomatic
+          missions, envoys (Dutas) are classified into exactly three distinct categories
+          based on their level of authority: 1. Nisrishtarthah: A Plenipotentiary
+          Ambassador endowed with full ministerial qualifications and discretionary
+          authority to negotiate treaties. 2. Parimitarthah: An Envoy Extraordinary
+          entrusted with a strictly limited, predefined mission. 3. Shasanaharah: A Royal
+          Messenger or Bearer of Dispatches authorized only to deliver written decrees.
+  SOURCES: ['page-19-chunk-0']
+==========================================================================================
+Q4. What metaphor does Chapter 2 of the provided text use to explain how a person of
+steady wisdom (Sthitaprajna) withdraws their senses from sense objects?
+  closest chunk: page-36-chunk-0 (similarity 0.666)
+  ANSWER: PART II, CHAPTER 2, VERSE 58: THE METAPHOR OF STEADY WISDOM (STHITAPRAJNA) In
+          Chapter 2 of the philosophical dialogue, the sage of steady wisdom
+          (Sthitaprajna) who completely withdraws their senses from external sense objects
+          is explicitly compared to a tortoise (kurma) drawing its head and limbs entirely
+          inside its protective shell.
+  SOURCES: ['page-36-chunk-0']
+==========================================================================================
+Q5. Which political coalition won the 2024 Indian General Election?
+  closest chunk: page-8-chunk-0 (similarity 0.289)
+  ANSWER: [not found]
+  SOURCES: []
+==========================================================================================
+Saved outputs.json
